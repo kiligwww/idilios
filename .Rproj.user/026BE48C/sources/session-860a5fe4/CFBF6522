@@ -1,0 +1,31 @@
+{
+    "id": "CFBF6522",
+    "path": "~/GitHub/idilios/conichiwa.qmd",
+    "project_path": "conichiwa.qmd",
+    "type": "quarto_markdown",
+    "hash": "3151953212",
+    "contents": "",
+    "dirty": false,
+    "created": 1774386007078.0,
+    "source_on_save": false,
+    "relative_order": 2,
+    "properties": {
+        "rmdVisualMode": "false",
+        "rmdVisualWrapConfigured": "true",
+        "source_window_id": "",
+        "Source": "Source",
+        "docOutlineVisible": "1",
+        "rmdVisualCollapsedChunks": "",
+        "cursorPosition": "84,0",
+        "scrollLine": "84",
+        "rmdVisualModeLocation": "157:667"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1774388375,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1774388375742,
+    "read_only": false,
+    "read_only_alternatives": []
+}

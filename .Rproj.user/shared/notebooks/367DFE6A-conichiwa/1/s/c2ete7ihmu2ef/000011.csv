@@ -1,0 +1,4 @@
+"0","proc_data$idenpa <- as_factor(proc_data$idenpa)
+"
+"2","Error: objeto 'proc_data' no encontrado
+"
